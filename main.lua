@@ -8,6 +8,7 @@ local LocalPlayer = Players.LocalPlayer
 local ALLOWED_USERS = {
     [11715499385] = true, -- Tu UserId 
 [10644363245] = true, -- Tu UserId
+[8481774053] = true, -- Tu UserId
 }
 
 if not ALLOWED_USERS[LocalPlayer.UserId] then
@@ -19,7 +20,7 @@ local Config = {
     AimbotKey = Enum.KeyCode.F,
     TargetPart = "Head",
     Smoothness = 0.15,
-    MaxDistance = 500,
+    MaxDistance = 2000,
     TeamCheck = true,
     WallCheck = true,
     ShowFOV = true,
